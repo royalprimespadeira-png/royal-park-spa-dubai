@@ -6,7 +6,7 @@ import { defaultContact } from "@/data/services";
 
 export default function Therapists({
   title = "Meet Our Signature Therapists",
-  subtitle = "Expert hands, thoughtful care, and a personalised spa experience in Deira, Dubai.",
+  subtitle = "Expert hands, thoughtful care, and a personalised spa experience in Deira.",
   therapists = defaultTherapists,
   className = "",
 }) {

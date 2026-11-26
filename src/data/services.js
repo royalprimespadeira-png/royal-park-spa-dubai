@@ -1,10 +1,10 @@
-// Royal Park Spa - Deira Dubai Services Data
+// Royal Park Spa - Deira Services Data
 // You can easily edit titles, descriptions, images, phone and WhatsApp numbers here.
 
 export const defaultContact = {
-  phone: "+971501234567",
-  phoneDisplay: "+971 50 123 4567",
-  whatsapp: "971501234567",
+  phone: "+971581013435",
+  phoneDisplay: "+71581013435",
+  whatsapp: "971581013435",
 };
 
 export const servicesData = [

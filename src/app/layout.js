@@ -1,11 +1,12 @@
 import "./globals.css";
+import Script from "next/script";
 import Footer from "@/components/Footer";
 import OfferPopup from "@/components/OfferPopup";
 import FloatingActions from "@/components/FloatingActions";
 
 export const metadata = {
-  title: "Royal Park Spa | Luxury Spa in Deira Dubai",
-  description: "Relax your body. Refresh your mind. Luxury Spa in Deira Dubai.",
+  title: "Royal Park Spa | Luxury Spa in Deira",
+  description: "Relax your body. Refresh your mind. Luxury Spa in Deira.",
   icons: {
     icon: "/images/icon.png",
   },
@@ -27,6 +28,30 @@ export default function RootLayout({ children }) {
         <OfferPopup />
         <FloatingActions />
         <Footer />
+        <Script id="google-tracking-init" strategy="afterInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag() { window.dataLayer.push(arguments); }
+            gtag('js', new Date());
+
+            gtag('event', 'conversion', {
+              'send_to': 'AW-18593534762/NMxPCL_zkr8dEKqmi6JF',
+              'value': 1.0,
+              'currency': 'INR'
+            });
+
+            gtag('event', 'conversion', {
+              'send_to': 'AW-18593534762/E-N0CLyDlL8dEKqmi6JF',
+              'value': 1.0,
+              'currency': 'INR'
+            });
+          `}
+        </Script>
+        <Script
+          id="google-tag-manager"
+          src="https://www.googletagmanager.com/gtm.js?id=GTM-N479J7K4"
+          strategy="afterInteractive"
+        />
       </body>
     </html>
   );

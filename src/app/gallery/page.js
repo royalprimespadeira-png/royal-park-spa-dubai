@@ -6,8 +6,8 @@ import { defaultContact } from "@/data/services";
 import Link from "next/link";
 
 export const metadata = {
-  title: "Sanctuary Gallery | Royal Park Spa Deira Dubai",
-  description: "View our photo gallery of private VIP suites, ambient massage rooms, organic aromatherapy oils, and relaxation lounges at Royal Park Spa in Deira Dubai.",
+  title: "Sanctuary Gallery | Royal Park Spa Deira",
+  description: "View our photo gallery of private VIP suites, ambient massage rooms, organic aromatherapy oils, and relaxation lounges at Royal Park Spa in Deira.",
 };
 
 export const dynamic = "force-dynamic";

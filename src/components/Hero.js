@@ -4,27 +4,27 @@ import Image from "next/image";
 import { useEffect, useState } from "react";
 
 export default function Hero({
-  phone = "+971501234567",
-  whatsapp = "971501234567",
+  phone = "+971581013435",
+  whatsapp = "971581013435",
 }) {
   const whatsappUrl = `https://wa.me/${whatsapp}?text=${encodeURIComponent("Hello Royal Park Spa, I want to book an appointment.")}`;
   const slides = [
     {
       image: "/images/hero-bg.webp",
-      headingLine1: "Luxury Spa",
-      headingLine2: "in Deira Dubai",
+      headingLine1: "No.1 spa ",
+      headingLine2: "in Deira",
       alt: "Royal Park Spa luxury ambiance",
     },
     {
       image: "/images/gallerybg.webp",
       headingLine1: "Best Spa",
-      headingLine2: " in Dubai",
+      headingLine2: " in Deira",
       alt: "Royal Park Spa gallery",
     },
     {
       image: "/images/contacbg.webp",
-      headingLine1: "Best Massage Spa",
-      headingLine2: "in Deira, Dubai",
+      headingLine1: "Expert Staff Is Available",
+      headingLine2: "in Deira",
       alt: "Royal Park Spa location",
     },
   ];
@@ -72,7 +72,7 @@ export default function Hero({
               href={`tel:${phone}`}
               className="border border-[#dfd3c4]/80 text-[#fcf9f4] bg-[#160f0b]/55 hover:bg-[#160f0b]/75 font-semibold rounded-full px-6 sm:px-8 md:px-9 py-3 sm:py-3.5 md:py-4 text-sm sm:text-base tracking-wide shadow-[0_4px_22px_rgba(0,0,0,0.65)] backdrop-blur-sm transition-all duration-300 hover:scale-105 whitespace-nowrap cursor-pointer active:scale-95"
             >
-              Call Concierge
+              Call
             </a>
 
             <a

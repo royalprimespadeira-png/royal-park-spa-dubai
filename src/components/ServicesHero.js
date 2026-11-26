@@ -33,11 +33,11 @@ function WhatsAppIcon({ className = "w-3.5 h-3.5 text-[#4ade80]" }) {
 }
 
 export default function ServicesHero({
-  kicker = "ROYAL PARK SPA • DEIRA DUBAI",
-  title = "Best Massage Services in Deira Dubai",
+  kicker = "ROYAL PARK SPA • Deira",
+  title = "Best Massage Services in Deira",
   subtitle = "Authentic massage therapies and private spa rituals by certified therapists.",
-  phone = "+971501234567",
-  whatsapp = "971501234567",
+  phone = "+971581013435",
+  whatsapp = "971581013435",
   heroImage = "/images/serivicesbg.webp",
 }) {
   const callUrl = `tel:${phone}`;
@@ -62,7 +62,7 @@ export default function ServicesHero({
             href={callUrl}
             className="border border-[#dfd3c4]/80 text-[#fcf9f4] bg-[#160f0b]/55 hover:bg-[#160f0b]/75 rounded-full px-6 sm:px-8 py-3 text-sm sm:text-base font-medium tracking-wide shadow-lg backdrop-blur-sm transition-all"
           >
-            Call Concierge
+            Call
           </a>
           <a
             href={whatsappUrl}

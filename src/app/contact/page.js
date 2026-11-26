@@ -4,8 +4,8 @@ import Contact from "@/components/Contact";
 import { contactData } from "@/data/contact";
 
 export const metadata = {
-  title: "Contact & Location | Royal Park Spa Deira Dubai",
-  description: "Contact Royal Park Spa in Deira Dubai. Find our address, phone numbers, WhatsApp, opening hours, booking form, and Google Map location.",
+  title: "Contact & Location | Royal Park Spa Deira",
+  description: "Contact Royal Park Spa in Deira. Find our address, phone numbers, WhatsApp, opening hours, booking form, and Google Map location.",
 };
 
 export const dynamic = "force-dynamic";

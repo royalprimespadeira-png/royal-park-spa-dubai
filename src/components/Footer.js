@@ -66,7 +66,7 @@ export default function Footer() {
         <div className="bg-[#140d09]/90 border border-[#8d735b]/45 rounded-2xl sm:rounded-3xl p-5 sm:p-8 md:p-10 mb-12 sm:mb-16 flex flex-col md:flex-row items-center justify-between gap-5 sm:gap-6 shadow-2xl backdrop-blur-md">
           <div className="text-center md:text-left">
             <span className="text-[10px] sm:text-[11px] uppercase tracking-[0.25em] text-[#dfc5a6] font-medium block mb-1">
-              EXCLUSIVE SANCTUARY IN DEIRA DUBAI
+              EXCLUSIVE SANCTUARY IN Deira
             </span>
             <h3 className="font-serif text-xl sm:text-3xl lg:text-4xl text-[#fcf9f4] font-normal leading-snug">
               Unwind With Bespoke Wellness Today
@@ -82,7 +82,7 @@ export default function Footer() {
               className="w-full sm:w-auto text-center bg-[#dfc5a6] hover:bg-[#ebd8c5] text-[#2c1d14] rounded-full px-6 py-2.5 sm:py-3 text-xs sm:text-sm font-medium tracking-wide shadow-lg transition-all flex items-center justify-center gap-2 cursor-pointer"
             >
               <PhoneIcon className="w-3.5 h-3.5 text-[#2c1d14]" />
-              <span>Call Concierge</span>
+              <span>Call</span>
             </a>
 
             <a
@@ -113,7 +113,7 @@ export default function Footer() {
             </Link>
 
             <p className="text-[#c7b7a6] text-xs sm:text-sm font-light leading-relaxed mb-5 max-w-sm">
-              An oasis of authentic holistic therapies, certified international therapists, and luxurious private suites nestled in the heart of Deira Dubai.
+              An oasis of authentic holistic therapies, certified international therapists, and luxurious private suites nestled in the heart of Deira.
             </p>
 
             <div className="flex flex-wrap items-center gap-2">
@@ -233,7 +233,7 @@ export default function Footer() {
         {/* ==================== 3. BOTTOM COPYRIGHT & BACK TO TOP ==================== */}
         <div className="pt-6 sm:pt-8 flex flex-col sm:flex-row items-center justify-between gap-3 sm:gap-4 text-xs font-light text-[#8e7e70] text-center sm:text-left">
           <p>
-            © {new Date().getFullYear()} Royal Park Spa Deira Dubai. All Rights Reserved.
+            © {new Date().getFullYear()} Royal Park Spa Deira. All Rights Reserved.
           </p>
 
           <p className="italic font-serif text-[#b89f80] text-sm hidden sm:block">

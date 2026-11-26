@@ -3,22 +3,22 @@
 
 export const contactData = {
   brandName: "Royal Park Spa",
-  tagline: "Your Private Sanctuary of Serenity in Deira Dubai",
+  tagline: "Your Private Sanctuary of Serenity in Deira",
   address: {
     line1: "The Park Hotel, 27 Street, Road",
-    line2: "Port Saeed, Deira, Dubai, United Arab Emirates",
+    line2: "Port Saeed, Deira, United Arab Emirates",
     landmark: "The Park Hotel, Port Saeed",
     directionsUrl:
       "https://www.google.com/maps/search/?api=1&query=The%20Park%20Hotel%2C%2027%20Street%2C%20Road%2C%20Port%20Saeed%2C%20Deira%2C%20Dubai%2C%20United%20Arab%20Emirates",
   },
   phones: [
-    { number: "+971501234567", display: "+971 50 123 4567" },
-    { number: "+97142345678", display: "+971 4 234 5678" },
+    { number: "+971581013435", display: "+971581013435" },
+    { number: "+971581013435", display: "+971581013435" },
   ],
   whatsapp: {
-    number: "971501234567",
-    display: "+971 50 123 4567",
-    defaultMessage: "Hello Royal Park Spa, I would like to inquire about booking an appointment in Deira Dubai.",
+    number: "971581013435",
+    display: "+971581013435",
+    defaultMessage: "Hello Royal Park Spa, I would like to inquire about booking an appointment in Deira.",
   },
   email: "info.royalparkspa@gmail.com",
   openingHours: [

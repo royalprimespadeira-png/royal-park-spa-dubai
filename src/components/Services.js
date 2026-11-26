@@ -21,7 +21,7 @@ function WhatsAppIcon({ className = "w-4 h-4" }) {
 
 export default function Services({
   title = "Spa Services",
-  subtitle = "Experience authentic therapeutic rejuvenation crafted with warm essential oils and certified therapists in Deira Dubai.",
+  subtitle = "Experience authentic therapeutic rejuvenation crafted with warm essential oils and certified therapists in Deira.",
   services = defaultServices,
   className = "",
 }) {
@@ -127,10 +127,10 @@ export default function Services({
           <p className="text-[#a4917e] text-xs sm:text-sm font-light">
             Need a personalized therapeutic package? Call our concierge at{" "}
             <a
-              href="tel:+971501234567"
+              href="tel:+971581013435"
               className="text-[#dfc5a6] underline underline-offset-4 hover:text-white transition-colors"
             >
-              +971 50 123 4567
+              +71581013435
             </a>
           </p>
         </div>

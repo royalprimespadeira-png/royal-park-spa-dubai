@@ -34,11 +34,11 @@ function WhatsAppIcon({ className = "w-3.5 h-3.5 text-[#4ade80]" }) {
 }
 
 export default function ContactHero({
-  kicker = "RESERVATIONS & CONCIERGE • DEIRA DUBAI",
-  title = "Royal Park Spa in Deira Dubai",
+  kicker = "RESERVATIONS & CONCIERGE • Deira",
+  title = "Royal Park Spa in Deira",
   subtitle = "Visit our private spa or reserve your therapy session by phone or WhatsApp.",
-  phone = contactData?.phones?.[0]?.number || "+971501234567",
-  whatsapp = contactData?.whatsapp?.number || "971501234567",
+  phone = contactData?.phones?.[0]?.number || "+971581013435",
+  whatsapp = contactData?.whatsapp?.number || "971581013435",
   heroImage = "/images/contacbg.webp",
 }) {
   const callUrl = `tel:${phone}`;
@@ -63,7 +63,7 @@ export default function ContactHero({
             href={callUrl}
             className="border border-[#dfd3c4]/80 text-[#fcf9f4] bg-[#160f0b]/55 hover:bg-[#160f0b]/75 rounded-full px-6 sm:px-8 py-3 text-sm sm:text-base font-medium tracking-wide shadow-lg backdrop-blur-sm transition-all"
           >
-            Call Concierge
+            Call
           </a>
           <a
             href={whatsappUrl}

@@ -17,8 +17,8 @@ function WhatsAppIcon({ className = "w-5 h-5" }) {
 }
 
 export default function FloatingActions({
-  phone = "+971501234567",
-  whatsapp = "971501234567",
+  phone = "+971581013435",
+  whatsapp = "971581013435",
 }) {
   const whatsappUrl = `https://wa.me/${whatsapp}?text=${encodeURIComponent(
     "Hello Royal Park Spa, I want to book an appointment."

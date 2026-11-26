@@ -3,8 +3,8 @@ import AboutHero from "@/components/AboutHero";
 import About from "@/components/About";
 
 export const metadata = {
-  title: "About Us | Royal Park Spa Deira Dubai",
-  description: "Learn more about Royal Park Spa in Deira Dubai, our 10+ years wellness heritage, 4 core pillars, and bespoke therapeutic philosophy.",
+  title: "About Us | Royal Park Spa Deira",
+  description: "Learn more about Royal Park Spa in Deira, our 10+ years wellness heritage, 4 core pillars, and bespoke therapeutic philosophy.",
 };
 
 export const dynamic = "force-dynamic";

@@ -11,10 +11,10 @@ function WhatsAppIcon({ className = "w-3.5 h-3.5" }) {
 
 export default function AboutHero({
   kicker = "OUR HERITAGE • 10+ YEARS EXCELLENCE",
-  title = "Luxury Spa in Deira Dubai",
+  title = "Luxury Spa in Deira",
   subtitle = "Premium spa treatments, privacy, and peaceful wellness in the heart of Deira.",
-  phone = "+971501234567",
-  whatsapp = "971501234567",
+  phone = "+971581013435",
+  whatsapp = "971581013435",
   heroImage = "/images/aboutbg.webp",
 }) {
   const callUrl = `tel:${phone}`;
@@ -39,7 +39,7 @@ export default function AboutHero({
             href={callUrl}
             className="border border-[#dfd3c4]/80 text-[#fcf9f4] bg-[#160f0b]/55 hover:bg-[#160f0b]/75 rounded-full px-6 sm:px-8 py-3 text-sm sm:text-base font-medium tracking-wide shadow-lg backdrop-blur-sm transition-all"
           >
-            Call Concierge
+            Call
           </a>
           <a
             href={whatsappUrl}

@@ -5,9 +5,9 @@ import { useCallback, useEffect, useState } from "react";
 
 export default function OfferPopup({
   image = "/images/services/ser1.webp",
-  phone = "+971501234567",
-  phoneDisplay = "+971 50 123 4567",
-  whatsapp = "971501234567",
+  phone = "+971581013435",
+  phoneDisplay = "+71581013435",
+  whatsapp = "971581013435",
 }) {
   const [open, setOpen] = useState(false);
 
@@ -77,7 +77,7 @@ export default function OfferPopup({
 
           <div className="flex flex-col items-center justify-center px-5 py-5 text-center sm:px-7 sm:py-6">
             <span className="text-[10px] font-medium uppercase tracking-[0.28em] text-[#dfc5a6] sm:text-xs">
-              Exclusive Deira Dubai Offer
+              Exclusive Deira Offer
             </span>
 
             <h2

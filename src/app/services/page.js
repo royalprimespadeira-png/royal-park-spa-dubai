@@ -5,8 +5,8 @@ import { servicesData, defaultContact } from "@/data/services";
 import Link from "next/link";
 
 export const metadata = {
-  title: "Spa Services | Royal Park Spa Deira Dubai",
-  description: "Explore our 8 signature spa therapies in Deira Dubai including Full Body Massage, Aromatherapy, Hot Stone, Balinese, Moroccan Bath & Scrub.",
+  title: "Spa Services | Royal Park Spa Deira",
+  description: "Explore our 8 signature spa therapies in Deira including Full Body Massage, Aromatherapy, Hot Stone, Balinese, Moroccan Bath & Scrub.",
 };
 
 export const dynamic = "force-dynamic";
@@ -31,7 +31,7 @@ export default function ServicesPage() {
       <div className="w-full bg-[#140e0b] border-t border-[#8d735b]/30 py-16 px-4 sm:px-6 md:px-12 text-center">
         <div className="max-w-2xl mx-auto">
           <span className="text-xs uppercase tracking-[0.2em] text-[#dfc5a6] block mb-2 font-medium">
-            VISIT US IN DEIRA DUBAI
+            VISIT US IN Deira
           </span>
           <h3 className="font-serif text-2xl sm:text-3xl text-[#fcf9f4] mb-4 font-normal">
             Ready to Experience Pure Tranquility?

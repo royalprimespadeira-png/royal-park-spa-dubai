@@ -6,8 +6,8 @@ import { defaultContact } from "@/data/services";
 import Link from "next/link";
 
 export const metadata = {
-  title: "Our Therapists | Royal Park Spa Deira Dubai",
-  description: "Meet the certified team of international therapists and wellness experts at Royal Park Spa in Deira Dubai.",
+  title: "Our Therapists | Royal Park Spa Deira",
+  description: "Meet the certified team of international therapists and wellness experts at Royal Park Spa in Deira.",
 };
 
 export const dynamic = "force-dynamic";
@@ -25,7 +25,7 @@ export default function TherapistsPage() {
       <Therapists
         therapists={therapistsData}
         title="Meet Our Signature Therapists"
-        subtitle="Expert hands, thoughtful care, and a personalised spa experience in Deira, Dubai."
+        subtitle="Expert hands, thoughtful care, and a personalised spa experience in Deira."
       />
 
       {/* Bottom Visit & Concierge Section */}

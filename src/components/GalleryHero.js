@@ -3,9 +3,9 @@
 import Image from "next/image";
 
 export default function GalleryHero({
-  title = "Spa Gallery in Deira Dubai",
-  phone = "+971501234567",
-  whatsapp = "971501234567",
+  title = "Spa Gallery in Deira",
+  phone = "+971581013435",
+  whatsapp = "971581013435",
   bgImage = "/images/gallerybg.webp",
 }) {
   const callUrl = `tel:${phone}`;
@@ -31,7 +31,7 @@ export default function GalleryHero({
             href={callUrl}
             className="border border-[#dfd3c4]/80 text-[#fcf9f4] bg-[#160f0b]/55 hover:bg-[#160f0b]/75 rounded-full px-6 sm:px-8 py-3 text-sm sm:text-base font-medium tracking-wide shadow-lg backdrop-blur-sm transition-all"
           >
-            Call Concierge
+            Call
           </a>
           <a
             href={whatsappUrl}

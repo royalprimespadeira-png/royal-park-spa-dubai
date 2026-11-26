@@ -51,8 +51,8 @@ export default function Navbar({
     { label: "About", href: "/about" },
     { label: "Contact", href: "/contact" },
   ],
-  phone = "+971501234567",
-  whatsapp = "971501234567",
+  phone = "+971581013435",
+  whatsapp = "971581013435",
   className = "",
 }) {
   const pathname = usePathname();
@@ -112,7 +112,7 @@ export default function Navbar({
           })}
         </nav>
 
-        {/* Desktop Right Action Buttons (Call Concierge & WhatsApp) */}
+        {/* Desktop Right Action Buttons (Call & WhatsApp) */}
         <div className="hidden lg:flex items-center gap-2.5 sm:gap-3">
           <a
             href={callUrl}
@@ -120,7 +120,7 @@ export default function Navbar({
             title="Call Royal Park Spa"
           >
             <PhoneIcon className="w-3.5 h-3.5 text-[#dfc5a6]" />
-            <span>Call Concierge</span>
+            <span>Call</span>
           </a>
 
           <a

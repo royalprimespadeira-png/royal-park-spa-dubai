@@ -64,7 +64,7 @@ export default function Contact({
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    const text = `Hello Royal Park Spa Deira Dubai,\n\nI want to book an appointment:\nName: ${formData.name}\nPhone: ${formData.phone}\nService: ${formData.service}\nDate: ${formData.date || "Today / Earliest"}\nTime: ${formData.time}\nNote: ${formData.message || "None"}`;
+    const text = `Hello Royal Park Spa Deira,\n\nI want to book an appointment:\nName: ${formData.name}\nPhone: ${formData.phone}\nService: ${formData.service}\nDate: ${formData.date || "Today / Earliest"}\nTime: ${formData.time}\nNote: ${formData.message || "None"}`;
     const url = `https://wa.me/${contact.whatsapp.number}?text=${encodeURIComponent(text)}`;
     window.open(url, "_blank");
     setSubmitted(true);
@@ -91,7 +91,7 @@ export default function Contact({
           </h2>
           <div className="w-12 sm:w-14 h-[1.5px] bg-[#d3c0ad]/70 mx-auto my-3 sm:my-5" />
           <p className="text-[#c7b7a6] text-xs sm:text-sm md:text-base font-light leading-relaxed">
-            Located in prime Deira Dubai, open daily with private luxury suites and personalized holistic care.
+            Located in prime Deira, open daily with private luxury suites and personalized holistic care.
           </p>
         </div>
 
@@ -156,7 +156,7 @@ export default function Contact({
                         required
                         value={formData.phone}
                         onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                        placeholder="+971 50 123 4567"
+                        placeholder="+71581013435"
                         className="w-full bg-[#1e140e] border border-[#8d735b]/40 focus:border-[#dfc5a6] rounded-xl px-4 py-3 text-base sm:text-sm text-[#fcf9f4] placeholder-[#7d6e61] outline-none transition-colors"
                       />
                     </div>
@@ -226,7 +226,7 @@ export default function Contact({
             </div>
 
             <p className="text-[11px] text-[#8e7e70] font-light mt-3 sm:mt-4 text-center">
-              🔒 Instant confirmation via WhatsApp & Call • Deira Dubai
+              🔒 Instant confirmation via WhatsApp & Call • Deira
             </p>
           </div>
 
@@ -346,7 +346,7 @@ export default function Contact({
             <div className="flex items-center gap-2">
               <MapPinIcon className="w-4 h-4 text-[#dfc5a6]" />
               <span className="font-serif text-sm sm:text-lg text-[#fcf9f4]">
-                Royal Park Spa Sanctuary • Deira, Dubai
+                Royal Park Spa Sanctuary • Deira
               </span>
             </div>
 
@@ -363,7 +363,7 @@ export default function Contact({
           {/* Interactive Google Map Iframe */}
           <div className="relative w-full h-[280px] sm:h-[360px] md:h-[440px]">
             <iframe
-              title="Royal Park Spa Deira Dubai Map"
+              title="Royal Park Spa Deira Map"
               src={contact.mapEmbedUrl}
               width="100%"
               height="100%"
